@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#134e44">
+    <title>课表与 DDL 助手</title>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="mast-inner">
+        <a class="brand" href="#week"><span class="calendar-mark" aria-hidden="true"></span>课表与 DDL 助手</a>
+        <nav aria-label="主导航">
+          <a href="#week">每周概览</a><a href="#items">事项清单</a>
+        </nav>
+        <span class="zone"><i></i>上海时间</span>
+      </div>
+    </header>
+    <main id="app"></main>
+    <dialog id="editor" aria-labelledby="editor-title"></dialog>
+    <div class="toast" role="status" id="toast"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
